@@ -3,7 +3,6 @@
 # Personal configuration values for Student ID 241008628
 maintainer_id="241008628"
 high_value_limit=900
-CARD_NUMBER=4111-2222-3333-4444
 
 # Use the first argument as the target directory, defaulting to "batches"
 target_dir="${1:-batches}"
